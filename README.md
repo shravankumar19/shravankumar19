@@ -61,7 +61,7 @@ The system focuses on improving library administration by managing books, mainta
 
 **Programming Languages**
 
-Python · JavaScript · PHP
+C · Python · JavaScript · PHP
 
 **Frontend Development**
 
