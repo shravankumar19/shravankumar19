@@ -38,7 +38,19 @@ An AI-powered financial transaction intelligence platform designed to simulate U
 
 React · Vite · Python · FastAPI · SQLite · XGBoost · SHAP
 
-### 2. Library Management System
+### 2. ITAMS — IT Asset Management System
+
+ITAMS is a system designed to help organizations manage their IT equipment and resources in one place. It keeps asset information organized and makes it easier to track equipment throughout its lifecycle, from assignment to retirement.
+
+**Key Features**
+- **Asset Records:** Maintain details of organizational IT equipment.
+- **Inventory Management:** Keep track of available assets and their status.
+- **Asset Assignment:** Record which assets are assigned and to whom.
+- **Maintenance Tracking:** Manage maintenance requests and asset servicing.
+- **Availability and Usage:** Monitor asset availability and usage.
+- **Lifecycle Management:** Track assets from allocation through retirement.
+
+### 3. Library Management System
 
 A web-based Library Management System developed using PHP to simplify and organize everyday library operations through a centralized application.
 
