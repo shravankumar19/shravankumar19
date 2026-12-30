@@ -1,39 +1,60 @@
 # Hi, I'm Shravan Kumar 👋
 
-**B.Tech CSE (Data Science) student · Aspiring Software Engineer**
+**B.Tech CSE (Data Science) student · Aspiring Software Engineer · Full-Stack Developer 🚀**
 
-I build full-stack applications that combine web development with machine learning. My current focus is explainable AI for financial fraud detection.
+I build full-stack applications that combine web development with machine learning 🤖. My current focus is **explainable AI (XAI)** 🔍 for **financial fraud detection** 💳, using **XGBoost** ⚡, **SHAP** 📊, and **data science** methods 🧪.
+
+🔑 **Keywords:** Full-Stack Development · Machine Learning · Explainable AI (XAI) · Fraud Detection · Data Science · REST APIs · React ⚛️ · FastAPI · Python 🐍 · SQLite 🗄️
 
 ## 🎓 Education
 
-**B.Tech in Computer Science and Engineering (Data Science)**, BV Raju Institute of Technology (BVRIT)
+**B.Tech in Computer Science and Engineering (Data Science)** 💻, BV Raju Institute of Technology (BVRIT) 🏫
 
 ## 🚀 Featured Projects
 
-### [DT-UPI: AI-Powered Digital Twin for UPI](https://github.com/shravankumar19/AI--Powered--Digital-Twin-UPI)
+### 💳 [DT-UPI: AI-Powered Digital Twin for UPI](https://github.com/shravankumar19/AI--Powered--Digital-Twin-UPI)
 
-A platform that simulates UPI transactions, scores their fraud risk with an XGBoost model, and explains each decision with SHAP. It has three role-based workspaces: admin, fraud analyst, and simulation user.
+Full-stack fraud risk analysis platform 🛡️ that simulates UPI transactions 📱, scores each one with an XGBoost classification model ⚡, and explains every decision with SHAP 📊. Features three role-based workspaces: admin 👑, fraud analyst 🕵️, and simulation user 👤.
 
-**Stack:** React 19, Vite, Python, FastAPI, SQLite, XGBoost, SHAP
+- 🚦 **Fraud risk scoring:** XGBoost model with Approve, Review, and Block decisions
+- 🔍 **Explainable AI:** SHAP feature-level explanations for each prediction
+- 👥 **Role-based workspaces:** separate dashboards for admin, fraud analyst, and simulation user
 
-### ITAMS: IT Asset Management System
+🛠️ **Stack:** React 19 ⚛️ · Vite ⚡ · Python 🐍 · FastAPI 🚀 · SQLite 🗄️ · XGBoost · SHAP
 
-A system that helps organisations manage their IT equipment and resources in one place, keeping asset information organised and making it easier to track equipment from assignment to retirement.
+🔑 **Keywords:** Fraud Detection · Explainable AI (XAI) · SHAP · XGBoost · Digital Twin · UPI · Machine Learning · Role-Based Access Control · REST APIs
 
-- **Asset records:** maintain details of organisational IT equipment
-- **Inventory management:** track available assets and their status
-- **Asset assignment:** record which assets are assigned, and to whom
-- **Maintenance tracking:** manage maintenance requests and asset servicing
-- **Availability and usage:** monitor asset availability and usage
-- **Lifecycle management:** track assets from allocation through retirement
+### 🏭 [ITAMS: IT Asset Management System](https://github.com/Gopinath9701/IT-assets-management)
 
-### [Library Management System](https://github.com/shravankumar19/library-management-system)
+Enterprise-style web application 🏢 for tracking the full IT asset lifecycle 🔄, from procurement and assignment to maintenance and retirement. Built as a team project 👥 with Team Gama, Department of CSE (Data Science).
 
-A web-based library application for managing books, members, borrowing transactions, and inventory records.
+- 📦 **Asset lifecycle management:** registration, assignment, reassignment, and retirement
+- 🔧 **Maintenance management:** issue reporting, repair tracking, and service history
+- 🔐 **Role-based access control (RBAC):** admin, asset manager, employee, and technician roles
+- 📈 **Reporting:** inventory, assignment, maintenance, and retirement reports
+- ⚙️ **DevOps delivery:** CI/CD with Jenkins, containerised with Docker 🐳, orchestrated with Kubernetes ☸️
 
-**Stack:** PHP
+🙋 **My contribution:** [add your part here, e.g. "Developed the asset assignment and ownership history module"]
+
+🛠️ **Stack:** React.js ⚛️ · Node.js 🟢 · REST APIs · PostgreSQL 🐘 · Docker 🐳 · Kubernetes ☸️ · Jenkins · Git
+
+🔑 **Keywords:** IT Asset Management · Asset Lifecycle · Inventory Management · Maintenance Management · Role-Based Access Control · REST APIs · DevOps · CI/CD · Docker · Kubernetes · Jenkins
+
+### 📚 [Library Management System](https://github.com/shravankumar19/library-management-system)
+
+Web-based library application 🌐 for managing books 📖, members 👥, borrowing transactions 🔁, and inventory records 🗂️.
+
+- 📖 **Book management:** maintain the catalogue and track inventory records
+- 🧑‍🤝‍🧑 **Member management:** manage library members and their records
+- 🔁 **Borrowing transactions:** record issues and returns
+
+🛠️ **Stack:** PHP 🐘
+
+🔑 **Keywords:** Web Application · Library Management · Inventory Management · CRUD · PHP
 
 ## 🛠 Skills
+
+🔑 **Keywords:** Programming Languages · Web Development · Machine Learning · Data Science · Databases · Version Control
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
